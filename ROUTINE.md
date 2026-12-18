@@ -44,7 +44,8 @@ do not do it. If Vasco withdraws this, delete this paragraph and the scheduled t
    that is not Closed Won. No deal is fine: the task goes on the contact only.
 
 5. **Rank and cap.** Within each list, sort by fleet size (largest first, unknown last), then by links
-   clicked. Keep the top **15** across both lists (Opportunities first). List the rest in the report as "not scheduled today".
+   clicked. Customers are never dropped: schedule every customer, then fill the remaining slots
+   up to **15** with Opportunities. List the rest in the report as "not scheduled today".
 
 6. **Create the tasks** (`manage_crm_objects`, at most 10 objects per call):
    - `hs_task_subject`: `Email click follow-up – <deal name, or contact name/email> (fleet N)`
